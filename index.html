@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Evaluación de matemáticas</title>
+<style>
+:root{--t:#1c2b3a;--a:#1f6f5c;--b:#d5dfdb}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.5 system-ui,sans-serif;background:#eef4f1;color:var(--t);padding:16px}
+main{max-width:560px;margin:0 auto;background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 18px #0001}
+h1{font-size:1.45rem;margin:0 0 8px}
+.op{display:block;width:100%;text-align:left;font:inherit;color:inherit;background:#fff;border:2px solid var(--b);border-radius:10px;padding:12px 14px;margin:8px 0;cursor:pointer}
+.op:hover,.op:focus-visible{border-color:var(--a)}
+label.op input{margin-right:10px;transform:scale(1.3)}
+.btn{font:inherit;font-weight:700;background:var(--a);color:#fff;border:0;border-radius:10px;padding:12px 22px;margin-top:14px;cursor:pointer;width:100%}
+.btn:disabled{opacity:.5}
+input[type=text]{width:100%;font:inherit;padding:12px;border:2px solid var(--b);border-radius:10px}
+small{color:#5b6b77}
+.q{font-size:1.35rem;font-weight:700;margin:14px 0;white-space:pre-line}
+progress{width:100%;accent-color:var(--a)}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script src="config.js"></script>
+<script src="preguntas.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
