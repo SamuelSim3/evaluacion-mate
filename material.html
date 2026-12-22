@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Material de matemáticas</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:12pt/1.45 system-ui,sans-serif;color:#14213d;background:#e9edf3}
+main,#panel{max-width:800px;margin:16px auto;background:#fff;padding:28px;border-radius:8px}
+header{display:flex;gap:14px;align-items:center;border-bottom:2px solid #14213d;padding-bottom:10px}
+header img{width:70px;height:70px}
+h1{font-size:16pt;margin:0}h2{font-size:13.5pt;margin:20px 0 4px;border-bottom:1px solid #ccd;break-after:avoid}
+h3{font-size:11pt;margin:10px 0 2px;break-after:avoid}
+ol{margin:4px 0 8px;padding-left:22px}li{break-inside:avoid;margin:4px 0}
+.ej li{margin-bottom:34px}
+.sol{margin:2px 0 8px;padding-left:18px;list-style:disc;color:#333}
+.firma{margin:48px 0 0 auto;width:260px;text-align:center;break-inside:avoid}
+.firma .rubrica{font:italic 20pt "Segoe Script","Brush Script MT",cursive}
+.firma .nombre{border-top:1px solid #14213d;padding-top:4px;display:flex;gap:8px;align-items:center;justify-content:center}
+.firma img{width:28px;height:28px}
+button{font:inherit;font-weight:700;padding:9px 16px;border:2px solid #14213d;border-radius:8px;background:#fff;color:#14213d;cursor:pointer;margin:4px 4px 4px 0}
+button.on{background:#14213d;color:#fff}
+#panel label{display:block}
+input[type=text]{font:inherit;padding:6px;width:100%;max-width:340px}
+@media print{@page{margin:16mm}body{background:#fff}#panel{display:none}main{margin:0;padding:0;max-width:none}}
+</style>
+</head>
+<body>
+<div id="panel"></div>
+<main id="hoja"></main>
+<script src="preguntas.js"></script>
+<script src="ejercicios.js"></script>
+<script src="material.js"></script>
+</body>
+</html>
