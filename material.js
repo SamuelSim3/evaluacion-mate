@@ -45,3 +45,9 @@ function hoja() {
   $("hoja").replaceChildren(...nodos);
 }
 panel(); hoja();
+
+// El nombre llega desde la hoja del maestro, sin viajar en el enlace
+addEventListener("message", e => {
+  if (!e.origin.endsWith(".googleusercontent.com") || typeof e.data?.alumno !== "string") return;
+  if (nombre.value !== e.data.alumno) { nombre.value = e.data.alumno.slice(0, 80); hoja(); }
+});
